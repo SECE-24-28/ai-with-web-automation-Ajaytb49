@@ -1,0 +1,9 @@
+RAG stands for Retrieval-Augmented Generation.
+
+A RAG system retrieves relevant information from a knowledge base and
+provides it as context to a language model before generating a response.
+
+Benefits of RAG:
+1. Reduces hallucinations
+2. Provides up-to-date information
+3. Allows domain-specific knowledge
